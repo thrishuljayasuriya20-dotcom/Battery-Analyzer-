@@ -1,0 +1,2 @@
+The Vehicle Battery Analyzer is an embedded system designed to measure and monitor the voltage of a vehicle battery using an PIC microcontroller. The system reads the battery voltage through the ADC (Analog to Digital Converter) and sends the measured value to a serial terminal using USART communication.
+This tool can be used for vehicle electrical diagnostics, helping technicians monitor battery condition and detect issues such as low battery voltage, charging faults, or weak batteries.
